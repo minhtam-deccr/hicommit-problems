@@ -21,7 +21,7 @@ int main() {
     tongtien= 50LL*1678 + 50LL*1734 + 100LL*2014 + 100LL*2536 + (k-300)*2834LL;
   }
   else
-    tongtien= 50LL*1678 + 50LL*1734 + 100LL*2014 + 100LL*2536 + 100LLL*2834+(k-400)*2927LL;
+    tongtien= 50LL*1678 + 50LL*1734 + 100LL*2014 + 100LL*2536 + 100LL*2834+(k-400)*2927LL;
   printf("%lld\n", tongtien);
   return 0;
 }
